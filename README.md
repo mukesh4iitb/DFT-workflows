@@ -1,6 +1,6 @@
 # DFT-workflows
 
-Tools for setting up, running and managing density functional theory (DFT) workflows.
+Tools for setting up, running and managing density functional theory (DFT) workflows. For papers that discuss and compare these tools, see the [tools review articles](docs/tools-reviews.md).
 
 ## Tools
 

@@ -1,6 +1,6 @@
 # pymatgen
 
-[Back to the tools list](../README.md)
+[← Tools list](../README.md) | [Tools reviews](tools-reviews.md)
 
 Python library for materials analysis: handles structures and molecules, reads and writes input and output files for VASP and other codes, and analyses results such as phase diagrams and band structures. Used by [atomate and atomate2](atomate.md).
 
